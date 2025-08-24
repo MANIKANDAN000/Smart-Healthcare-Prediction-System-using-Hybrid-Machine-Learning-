@@ -67,5 +67,5 @@ Follow these steps to get the project up and running on your local machine.
 **1. Clone the Repository**
 
 ```bash
-git clone https://github.com/your-username/smart-healthcare-prediction.git
+git clone git remote add origin https://github.com/MANIKANDAN000/Smart-Healthcare-Prediction-System-using-Hybrid-Machine-Learning-.git
 cd smart-healthcare-prediction
